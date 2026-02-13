@@ -1,6 +1,6 @@
 {
   "type": "scalar.function",
-  "description": "Evaluate ecosystem and framework compatibility for a library in a given project context. Scores how well a library integrates into its ecosystem across five dimensions: framework compatibility, convention adherence, build tool integration, runtime support, and version compatibility. Returns 0.0 (creates friction/incompatible) to 1.0 (first-class citizen in ecosystem).",
+  "description": "Evaluate library-ecosystem compatibility across framework integration, conventions, build tools, runtime support, and version fit. Returns 0.0-1.0 score.",
   "input_schema": {
     "type": "object",
     "description": "Input for evaluating library ecosystem compatibility",
